@@ -1,0 +1,50 @@
+AI/ML Intern
+
+About the Role:
+We are looking for an AI/ML Intern to work on machine learning and data science projects. The candidate will help build, train, evaluate, and deploy machine learning models.
+
+Required Skills:
+Python
+Machine Learning
+Statistics
+NumPy
+Pandas
+Scikit-learn
+SQL
+TensorFlow
+PyTorch
+
+Data Science:
+Data preprocessing
+Data cleaning
+Exploratory Data Analysis
+Feature engineering
+Model evaluation
+Classification
+Regression
+
+Deep Learning:
+Basic understanding of neural networks
+TensorFlow or PyTorch
+CNN and RNN fundamentals
+
+Deployment and Tools:
+Git and GitHub
+Docker
+REST APIs
+Cloud computing
+AWS
+
+Responsibilities:
+Build and evaluate machine learning models.
+Perform data preprocessing and exploratory data analysis.
+Work with Python, Pandas, NumPy, and Scikit-learn.
+Write SQL queries to analyze data.
+Experiment with deep learning models using TensorFlow or PyTorch.
+Collaborate with developers using Git and GitHub.
+Assist in deploying machine learning applications using APIs and Docker.
+
+Preferred Qualifications:
+Understanding of NLP is a plus.
+Knowledge of Streamlit is a plus.
+Good problem-solving and communication skills.
