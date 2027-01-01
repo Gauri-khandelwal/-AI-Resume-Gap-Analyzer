@@ -1,5 +1,16 @@
 # AI Resume-to-Job Description Gap Analyzer
 
+🚀 **Live Demo:** [Try AI Resume Gap Analyzer](https://hdefl4l2ur5ibxjn48qjub.streamlit.app/)
+
+💻 **GitHub Repository:** [View Source Code](https://github.com/Gauri-khandelwal/-AI-Resume-Gap-Analyzer)
+
+An AI-powered application that analyzes resumes against job descriptions, identifies missing skills, provides personalized learning recommendations, and generates AI-powered resume improvement suggestions.
+
+Built using Python, NLP, Retrieval-Augmented Generation (RAG), FAISS, Ollama, and Streamlit.
+
+## Project Overview
+# AI Resume-to-Job Description Gap Analyzer
+
 An AI-powered application that analyzes resumes against job descriptions, identifies missing skills, provides personalized learning recommendations, and generates AI-powered resume improvement suggestions.
 
 Built using Python, NLP, Retrieval-Augmented Generation (RAG), FAISS, Ollama, and Streamlit.
