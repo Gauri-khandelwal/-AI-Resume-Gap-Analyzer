@@ -61,18 +61,23 @@ This project helps candidates understand how well their resumes match a particul
 | PDF Generation | ReportLab |
 | Development Tools | VS Code, Jupyter Notebook, Git, GitHub |
 
-## Project Structure
 
-```text
-AI-Resume-Gap-Analyzer/
-│
 ## 📸 Project Screenshots
 
-### Home Page
+### 1. Home Page
 ![Home Page](screenshots/home.png)
 
-### Skill Matching
-![Skill Matching](screenshots/skill_matching.png)
+### 2. Skill Matching
+![Skill Matching](screenshots/skill%20matching.png)
 
-### RAG AI Insights
-![RAG Insights](screenshots/rag_insights.png)
+### 3. AI Insights
+![AI Insights](screenshots/ai.png)
+
+### 4. ATS Resume Checker
+![ATS Resume Checker](screenshots/ATS.png)
+
+### 5. Resume Builder
+![Resume Builder](screenshots/Resume%20builder.png)
+
+### 6. Resume Analysis
+![Resume Analysis](screenshots/analyze.png)
