@@ -66,3 +66,13 @@ This project helps candidates understand how well their resumes match a particul
 ```text
 AI-Resume-Gap-Analyzer/
 │
+## 📸 Project Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Skill Matching
+![Skill Matching](screenshots/skill_matching.png)
+
+### RAG AI Insights
+![RAG Insights](screenshots/rag_insights.png)
